@@ -52,10 +52,10 @@ public class MerchantRegistrationService {
 
         return MerchantResponse.builder()
                 .merchantCode(savedMerchant.getMerchantCode())
-                .ownerName(savedMerchant.getBusinessName())
+                .ownerName(savedMerchant.getOwnerName())
                 .apiKey(savedMerchant.getApiKey())
                 .status(savedMerchant.getStatus())
-                .messege("Merchant registered successfully. Awaiting admin approval.")
+                .message("Merchant registered successfully. Awaiting admin approval.")
                 .build();
 
 
